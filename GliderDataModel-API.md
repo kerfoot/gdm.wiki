@@ -1,13 +1,11 @@
 > [Wiki](https://github.com/kerfoot/gdm/wiki) ▸ **GliderDataModel API**
 
-# GliderDataModel API
-
-## Contents
+# Contents
 + [Introduction](#introduction)
 + [GliderDataModel](#gliderdatamodel)
 + [Utilities](#utilities)
 
-## Introduction
+# Introduction
 The **gdm** package contains the [GliderDataModel class](#gliderdatamodel), which is responsible for the conversion of a raw glider data file into into either a NetCDF-like [trajectory]() or [trajectoryProfile]() [xarray Dataset](). The instance is created by specifying a configuration directory that contains up to 4 [yaml]() configuration files:
 
 + [deployment.yml]()
@@ -30,6 +28,6 @@ Another method:
 
 returns an iterator to loop through all the profiles, provided via the indexed profile metadata DataFrame, and return an [xarray Dataset]() for each profile.
 
-## GliderDataModel
+# GliderDataModel
 
-## Utilities
+# Utilities
