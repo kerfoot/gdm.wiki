@@ -24,7 +24,7 @@ The objects returned by any of these methods are [xarray Datasets]() which can b
 
 Another method:
 
-+ [iter_profiles90]()
++ [iter_profiles()]()
 
 returns an iterator to loop through all the profiles, provided via the indexed profile metadata DataFrame, and return an [xarray Dataset]() for each profile.
 
