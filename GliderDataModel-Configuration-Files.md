@@ -2,7 +2,7 @@
 
 # Contents
 + [Introduction](#introduction)
-+ [deployment.yml](#deployment-configuration)
++ [Configuring the Deployment](#deployment-configuration)
 + [Configuring Global Attributes](#global-attribute-configuration)
 + [Configuring instruments](#instrument-configuration)
 + [Configuring variables](#variable-configuration)
