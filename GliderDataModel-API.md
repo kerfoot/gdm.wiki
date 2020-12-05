@@ -15,13 +15,18 @@ The **gdm** package contains the [GliderDataModel class](#gliderdatamodel), whic
 
 Examples of each of these files can be found [here]().
 
-Once configured, a [pandas DataFrame]() containing the file contents and, optionally, another [pandas DataFrame]() containing indexed profile metadata, 2 methods are used to export the data to an [xarray Dataset]():
+Once configured, the instance takes a [pandas DataFrame]() containing the file contents and, optionally, another [pandas DataFrame]() containing indexed profile metadata. There are 2 methods that export the data to an [xarray Dataset]():
 
 + [to_timeseries_dataset()]()
-+ [iter_profiles()]()
 + [slice_profile_dataset()]()
 
 The objects returned by any of these methods are [xarray Datasets]() which can be used for downstream data processing, analysis or exported to [CF](), [ACDD]() or [IOOS Metadata Profile]() compliant NetCDF files.
+
+Another method:
+
++ [iter_profiles]()
+
+returns an iterator to loop through all the profiles, provided via the indexed profile metadata DataFrame, and return an [xarray Dataset]() for each profile.
 
 ## GliderDataModel
 
