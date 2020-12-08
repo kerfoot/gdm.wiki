@@ -10,6 +10,7 @@
     + [Exporting to XArray](#exporting)
         + [trajectory](#exporting-trajectories)
         + [trajectoryProfile](#exporting-trajectoryprofiles)
+    + [Writing NetCDF Files](#writing-netcdfs)
 
 # Configuration
 Creation of an instance of the [GliderDataModel Class](https://github.com/kerfoot/gdm/blob/main/gdm/__init__.py) is the same for all glider platforms:
@@ -539,5 +540,17 @@ Another method:
 
 returns an iterator used to loop through all the profiles, provided via the indexed profile metadata DataFrame, and return an [xarray Dataset]() for each profile.
 
+### Writing NetCDFs
 
+The [iter_profiles()]() method is a quick way to iterate through all of the profiles contained in a dataset and write them to disk as NetCDF files:
+
+    > dba_files.iloc[0].file.split('_')[0]
+    > out_nc_path = '/Users/kerfoot/data/gliders/rucool/deployments/2020/ru29-20200908T1623/data/out/nc/sandbox'
+    > for profile_time, pro_ds in gdm.iter_profiles():
+        nc_path = os.path.join(out_nc_path, '{:}_{:}_rt.nc'.format(glider, profile_time.strftime('%Y%m%dT%H%M%S')))
+        logging.info('Writing {:}'.format(nc_path))
+        pro_ds.to_netcdf(nc_path)
+
+    2020-12-08 15:23:54,949<input>:INFO:Writing /Users/kerfoot/data/gliders/rucool/deployments/2020/ru29-20200908T1623/data/out/nc/sandbox/ru29_20200908T163403_rt.nc [line 3]
+    2020-12-08 15:23:56,472<input>:INFO:Writing /Users/kerfoot/data/gliders/rucool/deployments/2020/ru29-20200908T1623/data/out/nc/sandbox/ru29_20200908T164540_rt.nc [line 3]
 
