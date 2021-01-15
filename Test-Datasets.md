@@ -49,4 +49,4 @@ Execute the following to process all Slocum dba files located in /dba to IOOS Gl
 
     > cd ./gdm/scripts
     > conda activate gdm
-    > slocum_to_nc.py --profiles -o ../tests/datasets/ru16-20110810T1330/nc ../tests/datasets/ru16-20110810T1330/config ../tests/datasets/ru16-20110810T1330/dba/*.dat
+    > slocum_to_nc.py --clobber --profiles -o ../tests/datasets/ru16-20110810T1330/nc ../tests/datasets/ru16-20110810T1330/config ../tests/datasets/ru16-20110810T1330/dba/*.dat
