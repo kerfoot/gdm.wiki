@@ -50,3 +50,5 @@ Execute the following to process all Slocum dba files located in /dba to IOOS Gl
     > cd ./gdm/scripts
     > conda activate gdm
     > slocum_to_nc.py --clobber --profiles -o ../tests/datasets/ru16-20110810T1330/nc ../tests/datasets/ru16-20110810T1330/config ../tests/datasets/ru16-20110810T1330/dba/*.dat
+
+The resulting NetCDF files will be written to ../tests/datasets/ru16-20110810T1330/nc, so if you wish to not clobber them, you can specify an alternate destination via the -o option.
