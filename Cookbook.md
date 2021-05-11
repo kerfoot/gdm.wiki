@@ -26,7 +26,7 @@ The config_path is searched for one or more (preferably all) of the following YA
 + [instruments.yml](): contains information on the scientific payload including instrument serial numbers, calibration dates, etc.
 + [sensor_defs.yml](): contains descriptions of the sensors and optional variable mapping names.
 
-Examples of each of these files can be found [here]().
+Examples of each of these files can be found [here]() and are discussed [here](https://github.com/kerfoot/gdm/wiki/GliderDataModel-Configuration-Files).
 
 Once configured, we can look at the instance:
 
