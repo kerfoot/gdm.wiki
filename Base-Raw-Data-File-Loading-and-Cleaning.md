@@ -83,14 +83,6 @@ Outline of the steps involved in loading a raw Slocum glider data file and apply
    - [x] seabird
 2. Processing
    - [ ] seabird: Set all default value triplets (P,T,C) to NaN
-3. Calculate CTD parameters
-   - [ ] Depth
-   - [ ] Conductivity if rbr CTD
-   - [ ] Salinity
-   - [ ] Density
-   - [ ] Potential Density
-   - [ ] Potential Temperature
-   - [ ] Vertical Velocity
 
 ### Derive Parameters
 1. Profiles
