@@ -1,5 +1,12 @@
 Welcome to the gdm wiki!
 
+# Contents
+- [Background](#background)
+- [API](https://github.com/kerfoot/gdm/wiki/GliderDataModel-API)
+- [Required Configuration Files](https://github.com/kerfoot/gdm/wiki/GliderDataModel-Configuration-Files)
+- [Cookbook](https://github.com/kerfoot/gdm/wiki/Cookbook)
+- [Test Data Sets](https://github.com/kerfoot/gdm/wiki/Test-Datasets)
+
 ## Background
 The number of data processing and quality control packages, leveraging the power of [pandas](https://pandas.pydata.org/) and [xarray](http://xarray.pydata.org/), for profiling ocean glider data analysis has grown significantly over the last few years. The parallel, but separate, development of multiple profiling glider platforms and the associated operating systems, has resulted in widely varying native data formats (ASCII, NetCDF, etc.). The development of a common data model will allow users of varying technical backgrounds to harness the power of these community developed toolboxes and accelerate scientific analysis of these data sets.
 
